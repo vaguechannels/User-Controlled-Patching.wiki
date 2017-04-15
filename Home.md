@@ -1,12 +1,23 @@
-Welcome to the User-Controlled-Patching wiki!
-
-# User Controlled Deployment
+# Welcome to the User-Controlled-Patching wiki!
 
 ## Business Case
 * Users can’t control the installation happens at their endpoint.
 * Allow User to control software installation at their machine by installing it at that moment or post-pone it till the next update schedule.
 * Avoid software downtime during working hours.
 
+## User Controlled Package
+* Feature introduced in 8.1.01
+* Pre-requisite Properties
+
+     * marimba.subscription.usercontrolled.enabled = true
+     * marimba.tuner.display.nodisplay = false
+     * marimba.subscription.usercontrolled.stage = true
+     * marimba.tuner.trayicon**.enabled=false
+
+* On policy update, a balloon will be displayed
+* On right click on the UCS Icon and selecting View Software Details option, BMC Software Installation window will be displayed.
+
+** - Multiple properties involved.  Please refer to BMC BladeLogic Client Automation Reference Guide for more details.
 
 
 
