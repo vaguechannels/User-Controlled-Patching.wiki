@@ -19,6 +19,7 @@
  ![BubbleViewSoftwareUpdates](https://github.com/vaguechannels/User-Controlled-Patching/blob/master/UserControlledPatch/Files/BubbleViewSoftwareUpdates.png).
 
 * On right click on the UCS Icon and selecting View Software Details option, BMC Software Installation window will be displayed. 
+
 ![BubbleNewSoftware](https://github.com/vaguechannels/User-Controlled-Patching/blob/master/UserControlledPatch/Files/BubbleNewSoftware.png).
 
 ** - Multiple properties involved.  Please refer to BMC BladeLogic Client Automation Reference Guide for more details.
