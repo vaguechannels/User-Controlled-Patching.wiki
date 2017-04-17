@@ -32,3 +32,19 @@
 
 ![SoftwareInstallationWindow](https://github.com/vaguechannels/User-Controlled-Patching/blob/master/UserControlledPatch/Files/SoftwareInstallationWindow.png).
 ***
+## **Patching – User Controlled?**
+* Patch Reboots are User Controlled via CRS.
+* How can Patch Deployment be User Controlled?
+* Build Custom Package using Marimba API.
+* Setup Policy for Targets with Custom Package.
+* Reporting – Who initiated Patch Deployment? (Reporting Value-add)
+
+***
+
+## **Architecture – Workflow (Initial Design)**
+![UserControlledPatching_InitialWorkflow](https://github.com/vaguechannels/User-Controlled-Patching/blob/master/UserControlledPatch/Files/UserControlledPatching_InitialWorkflow.png).
+
+***
+
+## **Architecture – Workflow (Updated Design)**
+![UserControlledPatching_UpdatedWorkflow](https://github.com/vaguechannels/User-Controlled-Patching/blob/master/UserControlledPatch/Files/UserControlledPatching_UpdatedWorkflow.png).
