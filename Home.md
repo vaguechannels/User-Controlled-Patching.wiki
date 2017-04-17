@@ -1,11 +1,13 @@
-# Welcome to the User-Controlled-Patching wiki!
+# **USER CONTROLLED PATCHING**
+***
 
-## Business Case
+
+## **Business Case**
 * Users can’t control the installation happens at their endpoint.
 * Allow User to control software installation at their machine by installing it at that moment or post-pone it till the next update schedule.
 * Avoid software downtime during working hours.
-
-## User Controlled Package
+***
+## **User Controlled Deployment**
 * Feature introduced in 8.1.01
 * Pre-requisite Properties
 
@@ -13,6 +15,8 @@
      * marimba.tuner.display.nodisplay = false
      * marimba.subscription.usercontrolled.stage = true
      * marimba.tuner.trayicon**.enabled=false
+
+** - Multiple properties involved.  Please refer to BMC BladeLogic Client Automation Reference Guide for more details.
 
 * On policy update, a balloon will be displayed
 
@@ -22,6 +26,9 @@
 
 ![BubbleNewSoftware](https://github.com/vaguechannels/User-Controlled-Patching/blob/master/UserControlledPatch/Files/BubbleNewSoftware.png).
 
-** - Multiple properties involved.  Please refer to BMC BladeLogic Client Automation Reference Guide for more details.
+* Software Installation Window
+  * User can Click Install Now to install the packages immediately.
+  * Choose Snooze to postpone the installation for the chosen time.
 
-
+![SoftwareInstallationWindow](https://github.com/vaguechannels/User-Controlled-Patching/blob/master/UserControlledPatch/Files/SoftwareInstallationWindow.png).
+***
