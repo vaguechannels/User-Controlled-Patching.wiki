@@ -48,3 +48,21 @@
 
 ## **Architecture – Workflow (Updated Design)**
 ![UserControlledPatching_UpdatedWorkflow](https://github.com/vaguechannels/User-Controlled-Patching/blob/master/UserControlledPatch/Files/UserControlledPatching_UpdatedWorkflow.png).
+
+***
+
+## **Setup & Demo**
+ * Channel Parameters
+   * patchgroupurl=http://Transmitter:5282/PatchManagement/PatchGroups/Client_Skype_PatchGroup
+   * patchserviceurl=http://Transmitter:5282/Marimba/Current/PatchService
+   * preinstall.arguments=-deployPatchGroup Client_Skype_PatchGroup doNotDeleteGroups
+   * preuninstall.arguments=-remove
+   * timeout=90
+ * Debug Flag – Tuner Property
+   * marimba.usercontrolledpatch.debug.enabled=true/false
+
+![UserControlledPatching_PackageEditorAddScript](https://github.com/vaguechannels/User-Controlled-Patching/blob/master/UserControlledPatch/Files/UserControlledPatching_PackageEditorAddScript.png).
+***
+![UserControlledPatching_PackageEditorChannelProperties](https://github.com/vaguechannels/User-Controlled-Patching/blob/master/UserControlledPatch/Files/UserControlledPatching_PackageEditorChannelProperties.png).
+***
+![UserControlledPatching_SetupPolicy](https://github.com/vaguechannels/User-Controlled-Patching/blob/master/UserControlledPatch/Files/UserControlledPatching_SetupPolicy.png).
