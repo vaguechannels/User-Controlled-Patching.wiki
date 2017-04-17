@@ -51,7 +51,7 @@
 
 ***
 
-## **Setup & Demo**
+## **Configuration Setup**
  * Channel Parameters
    * patchgroupurl=http://Transmitter:5282/PatchManagement/PatchGroups/Client_Skype_PatchGroup
    * patchserviceurl=http://Transmitter:5282/Marimba/Current/PatchService
@@ -66,3 +66,15 @@
 ![UserControlledPatching_PackageEditorChannelProperties](https://github.com/vaguechannels/User-Controlled-Patching/blob/master/UserControlledPatch/Files/UserControlledPatching_PackageEditorChannelProperties.png).
 ***
 ![UserControlledPatching_SetupPolicy](https://github.com/vaguechannels/User-Controlled-Patching/blob/master/UserControlledPatch/Files/UserControlledPatching_SetupPolicy.png).
+***
+## **Demo**
+![BubbleViewSoftwareUpdates](https://github.com/vaguechannels/User-Controlled-Patching/blob/master/UserControlledPatch/Files/BubbleViewSoftwareUpdates.png).
+
+![BubbleNewSoftware](https://github.com/vaguechannels/User-Controlled-Patching/blob/master/UserControlledPatch/Files/BubbleNewSoftware.png).
+
+![UserControlledPatching_DemoSoftwareInstallationWindow](https://github.com/vaguechannels/User-Controlled-Patching/blob/master/UserControlledPatch/Files/UserControlledPatching_DemoSoftwareInstallationWindow.png).
+***
+## Reporting
+ * Snapshot of Registry Entries
+
+![UserControlledPatching_RegistryEntries](https://github.com/vaguechannels/User-Controlled-Patching/blob/master/UserControlledPatch/Files/UserControlledPatching_RegistryEntries.png).
